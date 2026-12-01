@@ -119,3 +119,34 @@
 - 新建 `Cards/Problems/Past-Quiz-Curved-Region-Five-Part-Comprehensive.md`，整理完整题目、标准步骤、个人实际错误及开卷定位。
 - 第（4）问混合型分布从无思路到独立正确；第（5）问仅凭表达式出现 X 误判不独立，仍待复测。
 - 第三章 §3.4 系统梳理、第二套历年题模拟及最终测验仍待完成。
+
+
+## 2026-12-01｜补录 11 月下旬习题四 B25/B26/B29/B33/B35 与习题五 B4 问答
+
+### Topic
+- 第四章：联合密度、方差/协方差、相关与独立、联合正态、正态样本均值；第五章：最大次序统计量依概率收敛。
+- 已将教材原题要点、计算步骤、使用条件保存为六张题目卡，链接见下。
+
+### What I Asked（真实学习疑问）
+- 从方差定义推导 $\operatorname{Var}(X+Y)$ 与协方差项。
+- B25：均匀分布方差为何能直接用 $(b-a)^2/12$，是否应该积分；矩形积分区域分离是否暗含随机变量独立。
+- B26：没有预先记忆二项分布方差时，如何用 0-1 随机变量推导 $np(1-p)$。
+- B33：协方差为 0 为什么能够判断 $X_2,X_3$ 独立；是否有老师讲授过的联合正态性质可直接用。
+- B29：结合特殊乘积 $\xi=XY$ 分辨边际正态与联合正态。
+- B35 与第五章 B4 已得到完整讲解，但未提交个人无提示解答。
+
+### Evidence and Status
+- 真实证据仅为提问、辨析和 AI 完整讲解；**无本轮独立闭卷答题、得分或复测结果**，均暂列待复测；不得据卡片数量判断已掌握。
+- 相关概念卡增补：[Expectation-Variance-and-Conditional-Expectation](../Cards/Concepts/Expectation-Variance-and-Conditional-Expectation.md)（保留原 Personal Summary）。
+
+### Cards
+- [习题四 B25](../Cards/Problems/Chapter4-B25-Dependence-and-Squared-Independence.md)
+- [习题四 B26](../Cards/Problems/Chapter4-B26-Dice-Count-Covariance.md)
+- [习题四 B29](../Cards/Problems/Chapter4-B29-Normal-Marginals-Not-Joint-Normal.md)
+- [习题四 B33](../Cards/Problems/Chapter4-B33-Multivariate-Normal-Linear-Transform.md)
+- [习题四 B35](../Cards/Problems/Chapter4-B35-Normal-Sample-Mean.md)
+- [习题五 B4](../Cards/Problems/Chapter5-B4-Uniform-Sample-Max-Convergence.md)
+
+### Next Step / Review
+- 最小复测：不看笔记，独立推导 0-1 分布方差与 B26 协方差，并解释 B25 的两类“拆分”以及 B33 的联合正态前提。
+- 建议在 2026-12-02 做首次短测；若完成后再安排 +3/+7 天变式复测。考试/作业 DDL 未从本轮核实。
